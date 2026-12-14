@@ -92,7 +92,7 @@ Tipping is customary at 15–20%, same as anywhere in Ontario. On a $30 cut that
 
 ## Choosing a Barber
 
-Three senior barbers, with different specialties:
+Three master barbers, with different specialties:
 
 - **Clark R.** — skin fades and classic cuts. Precise, symmetrical clipper work, and particularly strong on thicker or coarser hair.
 - **Ahmad F.** — beard sculpting and precision fades. The one to book if the beard is as much a part of your look as the cut.

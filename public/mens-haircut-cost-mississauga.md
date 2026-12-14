@@ -45,7 +45,7 @@ At $25–$40, you're into independent barbershops with experienced barbers who s
 
 At this tier, the consultation is real. The barber asks about your hair type, your schedule, your styling habits, and what you didn't like about your last cut. The fade — if that's what you're getting — is executed with the right technique and blended properly. The neckline is defined with a blade, not just a trimmer edge. The cut holds its shape for two to three weeks, not one.
 
-**Clip & Chill sits in this tier at $30 for a haircut.** That's a deliberate choice by the shop — pricing that keeps quality barbering accessible to the neighbourhood without compromising on the service. The barbers here — Clark R., Ahmad F., and Sido — are senior barbers. They're not cutting hair at $30 because they can't command more. They're doing it because that's how they built a shop with 808 five-star reviews from actual Erin Mills residents.
+**Clip & Chill sits in this tier at $30 for a haircut.** That's a deliberate choice by the shop — pricing that keeps quality barbering accessible to the neighbourhood without compromising on the service. The barbers here — Clark R., Ahmad F., and Sido — are master barbers. They're not cutting hair at $30 because they can't command more. They're doing it because that's how they built a shop with 808 five-star reviews from actual Erin Mills residents.
 
 ## The Premium Tier: Is It Worth It?
 

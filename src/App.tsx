@@ -142,7 +142,7 @@ const TrustBar = () => {
     { icon: MapPin,    label: '4099 Erin Mills Pkwy #4',     sub: 'Mississauga, ON L5L 3P9' },
     { icon: Car,       label: 'Free Parking On-Site',        sub: 'Plaza lot, right out front' },
     { icon: Building2, label: '2 Min from Town Centre',      sub: 'Near Erin Mills Town Centre' },
-    { icon: Scissors,  label: '3 Senior Barbers',            sub: 'Walk-ins welcome daily' },
+    { icon: Scissors,  label: '3 Master Barbers',            sub: 'Walk-ins welcome daily' },
     { icon: Clock,     label: 'Open 7 Days',                 sub: 'Mon–Sat 10am–8pm · Sun 11–7' },
   ];
   return (
@@ -650,13 +650,13 @@ const Team = () => {
     },
     {
       name: "Cherif",
-      role: "Senior Barber",
+      role: "Master Barber",
       specialty: "Skin Fades · Textured Cuts",
       image: "/team/cherif.webp"
     },
     {
       name: "Yaya",
-      role: "Senior Barber",
+      role: "Master Barber",
       specialty: "Curly Cuts · Tapers",
       image: "/team/yaya.webp"
     },
@@ -1014,7 +1014,7 @@ const HOME_FAQS = [
   },
   {
     q: "Do you cut kids' hair and curly or textured hair?",
-    a: "Yes. We do kids' haircuts (under 10) for $25, and our senior barbers specialise in curly, coily and textured hair as well as classic and modern men's styles.",
+    a: "Yes. We do kids' haircuts (under 10) for $25, and our master barbers specialise in curly, coily and textured hair as well as classic and modern men's styles.",
   },
 ];
 
@@ -1302,7 +1302,7 @@ export default function App() {
               }}
               className="text-white/30 mb-8 leading-relaxed font-light"
             >
-              Our three senior barbers specialise in precision fades, beard sculpting, hot towel shaves, and classic cuts — serving everyone from kids getting their first cut to regulars who drive across Mississauga for the consistency.
+              Our three master barbers specialise in precision fades, beard sculpting, hot towel shaves, and classic cuts — serving everyone from kids getting their first cut to regulars who drive across Mississauga for the consistency.
             </m.p>
 
             {/* Trust chips */}

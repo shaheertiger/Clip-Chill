@@ -76,7 +76,7 @@ The relevant details if you're evaluating:
 - **Walk-ins welcome daily**, online booking available.
 - **Free parking directly out front** — no meters, no time limit.
 - **No double-booking.** Every client gets the barber's full attention for the whole service.
-- **Three senior barbers with different specialties** — Clark R. on skin fades and classic cuts, Ahmad F. on beard sculpting and precision fades, Sido on textured cuts and hot towel shaves.
+- **Three master barbers with different specialties** — Clark R. on skin fades and classic cuts, Ahmad F. on beard sculpting and precision fades, Sido on textured cuts and hot towel shaves.
 
 Clients come from across the west end — Erin Mills, Streetsville, Meadowvale, Churchill Meadows, Sawmill Valley, The Collegeway, Credit Valley, Erindale — as well as Port Credit, Clarkson, Lorne Park, and from Oakville, Brampton, Etobicoke and Milton.
 

@@ -63,6 +63,6 @@ The Erin Mills area has options. What Clip & Chill offers that most of them don'
 
 The shop holds a **5.0 Google rating from over 808 reviews**. That volume of reviews at a perfect rating is not an accident — it reflects a shop that's been delivering at a consistent level long enough for hundreds of clients to come back and say so publicly. Read through the reviews and you'll find the same names (Clark, Ahmad, Sido) mentioned with specifics about the cut, the service, the experience. That detail signals regulars, not one-time visitors.
 
-The shop is not a chain. There's no corporate script, no upsell on products you don't need, no rotating roster of staff with inconsistent skill levels. The same three senior barbers are there, and each one takes the consultation seriously — asking about your hair, your lifestyle, what you want to do differently than last time.
+The shop is not a chain. There's no corporate script, no upsell on products you don't need, no rotating roster of staff with inconsistent skill levels. The same three master barbers are there, and each one takes the consultation seriously — asking about your hair, your lifestyle, what you want to do differently than last time.
 
 For anyone near Erin Mills Town Centre looking for a barbershop they can rely on, Clip & Chill is the right answer. Walk in any day of the week, or lock in a time online. The shop is open **Monday to Saturday 10am–8pm** and **Sunday 11am–7pm**, at 4099 Erin Mills Pkwy #4 in Mississauga.
